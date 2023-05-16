@@ -1,5 +1,5 @@
 
-<img width="500" alt="한동" src="https://github.com/wonjunseol/OSS_TeamProject/assets/128044721/e6a26a3b-1821-44bb-9366-80ba6981b990">
+     <img width="500" alt="한동" src="https://github.com/wonjunseol/OSS_TeamProject/assets/128044721/e6a26a3b-1821-44bb-9366-80ba6981b990">
 
 ### ⭐서비스 및 기능⭐
 1. 벌점 추가(학번으로 검색해서 찾고 벌점과 사례 추가)
