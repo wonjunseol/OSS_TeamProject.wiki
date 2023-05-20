@@ -86,7 +86,7 @@
 ##### 12. 종료
 * 시스템 종료
 
-### 기능 구현
+## 기능 구현
 
 * stack: C
 * IDE: Visul studio, git
