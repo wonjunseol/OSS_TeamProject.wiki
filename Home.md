@@ -2,7 +2,8 @@
 
 <img width="500" alt="한동" src="https://github.com/wonjunseol/OSS_TeamProject/assets/128044721/e6a26a3b-1821-44bb-9366-80ba6981b990">
 
-HGU Penalty System으로 더 편리하고 확실한 벌점 관리!
+
+### HGU Penalty System으로 더 편리하고 확실한 벌점 관리!
 
 
 
