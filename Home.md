@@ -121,6 +121,10 @@
 ### 참여자
 
 ##### ⭐Who Are We⭐
+| ![KakaoTalk_Photo_2023-05-16-14-46-52](https://github.com/wonjunseol/OSS_TeamProject/assets/130718201/160b741e-98c6-40d3-91f7-3bccf4edca03) | ![KakaoTalk_Photo_2023-05-16-14-52-31](https://github.com/wonjunseol/OSS_TeamProject/assets/130718201/bbad68bc-23d7-45bb-a9fe-a4a0aea21a64) | 
+| :--------------------------------------: | :-----------------------------------: | 
+|          **설원준(Wonjunseol)**          |         **안하경(Hakyoungan)**         |        
+
 - 안하경(Hakyoungan)
 - 설원준(wonjunseol)
 
