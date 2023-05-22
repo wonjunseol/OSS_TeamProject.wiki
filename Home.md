@@ -14,7 +14,7 @@
 1. [서비스](#서비스)
 - [서비스 상세](https://github.com/wonjunseol/OSS_TeamProject/wiki/%EC%84%9C%EB%B9%84%EC%8A%A4-%EC%83%81%EC%84%B8)
 - [사용 가이드](#사용-가이드)
-- [기능 구현](#기능-구현)
+- [기능 구현](https://github.com/wonjunseol/OSS_TeamProject/wiki/%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
 
 2. [협업](#협업)
 - [개발일지](#개발일지)
